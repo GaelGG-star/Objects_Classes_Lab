@@ -7,6 +7,7 @@
 
 #include <string>
 
+// Class declaration
 class BankAccount {
 private:
     std::string accountNumber;
@@ -17,12 +18,15 @@ public:
     BankAccount();
     BankAccount(std::string accountNumber, std::string accountHolderName, double balance);
 
+    // Getter methods
     std::string getAccountNumber() const;
     std::string getAccountHolderName() const;
     double getBalance() const;
 
+    // Setter method
     void setAccountHolderName(std::string name);
 
+    // Methods
     void deposit(double amount);
     void withdraw(double amount);
 };
