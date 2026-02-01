@@ -15,7 +15,7 @@ A C++ class for organzing bank accounts
 
 | Method Signature                                          | Return Type   | Description                                                                                      |
 |-----------------------------------------------------------|---------------|--------------------------------------------------------------------------------------------------|
-| `BankAccount(accountNumber, accountHolderName, balance)`  | (Constructor) | Initializes a new BankAccount object with a specified account number, name, and starting balance.|
+| `BankAccount(accountNumber, accountHolderName, balance)`  | `Constructor` | Initializes a new BankAccount object with a specified account number, name, and starting balance.|
 | `getAccountNumber() const`                                | `Getter`      | Returns the account number of the bank account.                                                  |
 | `getAccountHolderName() const`                            | `Getter`      | Returns the name of the account holder.                                                          |
 | `getBalance() const`                                      | `Getter`      | Returns the current balance of the account.                                                      |
